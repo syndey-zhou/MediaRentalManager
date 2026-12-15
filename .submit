@@ -1,0 +1,11 @@
+# Submit server .submit file for
+#  Course CMSC131_Fall26
+#  Project P7: Media Rental Manager
+
+courseName=CMSC131_Fall26
+semester=202608
+projectNumber=P7
+courseKey=22d16e9d8fb511eb
+authentication.type=cas
+baseURL=https://submit.cs.umd.edu:443/fall2026
+submitURL=https://submit.cs.umd.edu:443/fall2026/eclipse/SubmitProjectViaEclipse
